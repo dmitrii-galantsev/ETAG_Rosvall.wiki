@@ -1,6 +1,6 @@
-Welcome to the ETAG_Rosvall wiki!
+## Welcome to the ETAG_Rosvall wiki!
 
-This is a short guide on how to use the Arduino IDE to upload ETAG code.
+This is a short guide on how to use the Arduino IDE to upload and change ETAG code.
 
 [What are ETAGs?](https://github.com/dmitrii-galantsev/ETAG_Rosvall/wiki/How-to-change-ETAG's-settings%3F)
 
