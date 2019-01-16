@@ -9,12 +9,14 @@ Solution:
 3. repeat step 1 but select ETAG RFID
 4. repeat step 2
 Now you can either set the time from the Serial Monitor,
-or by reuploading the ETAG code (assuming SET_TIME_ON_COMPILE is set to 1)
+or by reuploading the ETAG code (assuming SET_TIME_ON_COMPILE is set to 1).
+This is a common problem with Arduino IDE as it caches the last time you compiled the firmware
+and saves the time in said cache. Above is the easiest way to overwrite cache.
 
 -Issue 2-
 Problem : Flash memory doesn't init properly and there is no board ID found in flash
 Solution: Turn it off and on. If that doesn't help - there is something funky going on.
-If no board ID is found refer to Issue 3
+If no board ID is found -> refer to Issue 3
 
 -Issue 3-
 Problem : No board ID found, data is stored in 0DATA.txt on SD Card
