@@ -7,3 +7,5 @@ This is a short guide on how to use the Arduino IDE to upload and change ETAG co
 - [What is Arduino IDE and how to program ETAGs?](https://github.com/dmitrii-galantsev/ETAG_Rosvall/wiki/What-is-Arduino-IDE-and-how-to-program-ETAGs%3F)
 
 - [How to change ETAG's settings?](https://github.com/dmitrii-galantsev/ETAG_Rosvall/wiki/How-to-change-ETAG's-settings%3F)
+
+- [Known Issues + troubleshooting hints](https://github.com/dmitrii-galantsev/ETAG_Rosvall/wiki/Known-Issues)
