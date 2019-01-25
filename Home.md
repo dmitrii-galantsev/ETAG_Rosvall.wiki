@@ -8,4 +8,4 @@ This is a short guide on how to use the Arduino IDE to upload and change ETAG co
 
 - [How to change ETAG's settings?](https://github.com/dmitrii-galantsev/ETAG_Rosvall/wiki/How-to-change-ETAG's-settings%3F)
 
-- [Known Issues + troubleshooting hints](https://github.com/dmitrii-galantsev/ETAG_Rosvall/wiki/Known-Issues)
+- [Known Issues + troubleshooting tips](https://github.com/dmitrii-galantsev/ETAG_Rosvall/wiki/Known-Issues)
