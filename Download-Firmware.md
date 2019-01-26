@@ -1,5 +1,5 @@
 # Download the source files from here.
-These are a little easier to import into online Arduino IDE.
+These are a little easier to import into Arduino IDE.
 
 Usually you want to use the stable version.
 
