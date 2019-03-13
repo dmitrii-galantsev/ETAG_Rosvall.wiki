@@ -5,7 +5,7 @@ Usually you want to use the stable version.
 
 Stable:
 
-- [V1.2](https://github.com/dmitrii-galantsev/ETAG_Rosvall/raw/master/archives/v1_2.zip)
+- [V1.3](https://github.com/dmitrii-galantsev/ETAG_Rosvall/raw/master/archives/v1_3.zip)
 
 Nightly:
 
